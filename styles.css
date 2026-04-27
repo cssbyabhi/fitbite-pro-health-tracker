@@ -1,0 +1,11 @@
+.glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-glow-primary {
+            text-shadow: 0 0 15px rgba(74, 225, 118, 0.4);
+        }
+body {
+      min-height: max(884px, 100dvh);
+    }

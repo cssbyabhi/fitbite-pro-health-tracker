@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="tailwind-config.js"></script>
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-slate-950/70 backdrop-blur-lg border-b border-white/10 shadow-[0_4_30px_rgba(34,197,94,0.1)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-500 text-2xl">emergency</span>
+<h1 class="text-xl font-black text-emerald-500 tracking-tighter font-lexend uppercase">FITBITE PRO</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:scale-105 transition-transform text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-surface-container-highest border border-white/10 overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="close-up portrait of a professional athletic woman with a confident expression in low-key dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS3F46ZPD53px4vTGTZZrer3FFSeMkr2ksAbcBxGZWD16JcgSNi7W_76Ytlg2HQ4JatJUX5zrD4wdMnkzcFO1H-YdQP0E6izMM10RLsVzMMlV9uT3Z-bJT4ZFZHg44b13YeWszwcQkcviKrsYej_A2_-EiuX5fbwJKcrq7VtoRUkDKxZTLSsIdpx0br5F31YN0f6w2FYF0SZQHkyM9jxXCoGbUjqNZfWwWuTcv8DDWz-yuX8K0fkcyXU6lBlNxaTMzov7Vrcyhd9dS"/>
+</div>
+</div>
+</header>
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col py-8 h-full w-[280px] border-r border-white/10 bg-slate-950/95 backdrop-blur-3xl hidden md:flex">
+<div class="px-6 mb-10 flex flex-col items-start">
+<div class="h-16 w-16 rounded-2xl bg-primary-container/20 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">emergency</span>
+</div>
+<h2 class="font-lexend text-sm font-medium text-emerald-500">Alex Rivers</h2>
+<p class="text-slate-400 text-xs">Pro Member</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-4 text-slate-400 px-6 py-3 hover:bg-white/5 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="font-lexend text-sm font-medium">AI Settings</span>
+</a>
+<a class="flex items-center gap-4 text-slate-400 px-6 py-3 hover:bg-white/5 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-lexend text-sm font-medium">Health Records</span>
+</a>
+<a class="flex items-center gap-4 text-emerald-500 bg-emerald-500/10 border-l-4 border-emerald-500 px-6 py-3" href="#">
+<span class="material-symbols-outlined">contact_emergency</span>
+<span class="font-lexend text-sm font-medium">Emergency Contacts</span>
+</a>
+<a class="flex items-center gap-4 text-slate-400 px-6 py-3 hover:bg-white/5 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-lexend text-sm font-medium">Subscription</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="flex items-center gap-4 text-slate-400 px-4 py-3 w-full hover:bg-error/10 hover:text-error transition-all rounded-xl">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-lexend text-sm font-medium">Logout</span>
+</button>
+<p class="text-[10px] text-slate-600 mt-4 uppercase tracking-widest px-4">v2.4.0</p>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-[280px] pt-24 pb-32 px-6 lg:px-12 max-w-7xl mx-auto">
+<!-- Hero Section & Search -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+<div>
+<h2 class="font-h1 text-h1 text-on-background mb-2">Emergency Hub</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">Critical care guides and rapid-response protocols for fitness-related emergencies.</p>
+</div>
+<div class="flex gap-3">
+<button class="bg-error text-white px-6 py-3 rounded-xl font-lexend font-bold flex items-center gap-2 hover:scale-105 transition-transform glow-error">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+                        Call 911
+                    </button>
+<button class="bg-surface-container-high text-white px-6 py-3 rounded-xl font-lexend font-bold border border-white/10 flex items-center gap-2 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">sos</span>
+                        SOS Alert
+                    </button>
+</div>
+</div>
+<div class="glass-card p-2 rounded-2xl flex items-center gap-3">
+<div class="flex-1 flex items-center gap-3 px-4">
+<span class="material-symbols-outlined text-slate-400">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-white w-full font-body-md py-3" placeholder="Search scenarios (e.g., 'Heat Stroke', 'Sprain')" type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-lexend font-bold hover:scale-105 transition-transform">
+                    Find Help
+                </button>
+</div>
+</section>
+<!-- Bento Grid Scenarios -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-12">
+<!-- Featured: Heat Stroke -->
+<div class="md:col-span-8 glass-card rounded-3xl overflow-hidden group hover:border-primary/50 transition-colors">
+<div class="relative h-64">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="a person sitting on a track at sunset holding a water bottle with sweat visible on their forehead, warm golden light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtSYd3SqQTvAdf4zNnMKHghHqy2fbCMUEz3Vpqy40qVO4SsNj69DGVcvDRwPjGXsDTCwjcyxsuUrHXF7vIruq_i2EdCD_dqr4znXsxljL4SIf5NPv7SMzceYvce3Jgoqk8-r8b7C8aPvhXRQPTgxi2-jgIjBtxWj05Q_7jXoLKi2cIfq-6RBWA5mjv7K5uwAtldLJ8742WEAfhvmFo1ZCGss4JoCRr7tdltBKLLnoRuK0gv4tl3ScCClWwpgH4YaUhB-T2TH0uVWhi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="bg-error/20 text-error px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest border border-error/30 mb-3 inline-block">High Priority</span>
+<h3 class="font-h2 text-h3 text-white">Heat Stroke Protocol</h3>
+</div>
+</div>
+<div class="p-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm">ac_unit</span>
+<span class="text-label-caps font-label-caps">Step 1</span>
+</div>
+<p class="text-on-surface text-sm font-medium">Move to shade &amp; remove excess clothing.</p>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm">water_drop</span>
+<span class="text-label-caps font-label-caps">Step 2</span>
+</div>
+<p class="text-on-surface text-sm font-medium">Apply cool water or ice packs to neck/armpits.</p>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm">medical_services</span>
+<span class="text-label-caps font-label-caps">Step 3</span>
+</div>
+<p class="text-on-surface text-sm font-medium">Hydrate slowly and wait for professional help.</p>
+</div>
+</div>
+</div>
+<!-- Quick Action: Sprained Ankle -->
+<div class="md:col-span-4 glass-card rounded-3xl p-8 flex flex-col justify-between hover:border-primary/50 transition-colors">
+<div>
+<div class="h-12 w-12 rounded-xl bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-2xl">healing</span>
+</div>
+<h3 class="font-h3 text-h3 text-white mb-4">R.I.C.E Method</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">R</span>
+<span class="text-on-surface-variant text-sm">Rest the injured limb immediately.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">I</span>
+<span class="text-on-surface-variant text-sm">Ice for 15-20 mins every hour.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">C</span>
+<span class="text-on-surface-variant text-sm">Compression with elastic bandage.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-primary font-bold">E</span>
+<span class="text-on-surface-variant text-sm">Elevate above heart level.</span>
+</li>
+</ul>
+</div>
+<button class="mt-8 text-primary font-lexend font-bold flex items-center gap-2 group">
+                    Full Injury Guide <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Card: Hydration Crisis -->
+<div class="md:col-span-4 glass-card rounded-3xl p-8 hover:border-primary/50 transition-colors">
+<div class="flex items-center justify-between mb-6">
+<span class="material-symbols-outlined text-tertiary text-4xl">local_drink</span>
+<span class="bg-tertiary/10 text-tertiary px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-tertiary/30">Common</span>
+</div>
+<h3 class="font-h3 text-h3 text-white mb-2">Dehydration</h3>
+<p class="text-on-surface-variant text-sm mb-6">Signs: Dizziness, dark urine, extreme fatigue. Start oral rehydration salts immediately.</p>
+<div class="h-1 w-full bg-white/5 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-3/4"></div>
+</div>
+<p class="text-[10px] text-slate-500 mt-2 uppercase tracking-tighter">Urgency Level: Moderate</p>
+</div>
+<!-- Card: Cardiac Awareness -->
+<div class="md:col-span-8 glass-card rounded-3xl p-8 flex flex-col md:flex-row gap-8 hover:border-error/50 transition-colors">
+<div class="md:w-1/2">
+<h3 class="font-h3 text-h3 text-white mb-4">Chest Pain / Heart</h3>
+<p class="text-on-surface-variant text-sm mb-6">In athletes, sudden chest pain or shortness of breath is a critical emergency. Do not attempt to "walk it off".</p>
+<div class="space-y-3">
+<div class="flex items-center gap-3 bg-error/10 p-3 rounded-xl border border-error/20">
+<span class="material-symbols-outlined text-error">call</span>
+<span class="text-error font-bold text-sm">Call EMS First</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-xl border border-white/10">
+<span class="material-symbols-outlined text-slate-400">medication</span>
+<span class="text-on-surface text-sm">Chew Aspirin if available</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 bg-slate-900/50 rounded-2xl border border-white/5 p-6 flex flex-col items-center justify-center text-center">
+<div class="relative">
+<span class="material-symbols-outlined text-6xl text-error opacity-20 animate-ping absolute inset-0">favorite</span>
+<span class="material-symbols-outlined text-6xl text-error relative">favorite</span>
+</div>
+<p class="font-lexend text-xs font-bold text-slate-400 mt-4 uppercase tracking-widest">Pulse Monitor Syncing...</p>
+<p class="text-on-surface-variant text-xs mt-2 italic">FitBite Pro wearable detected: Normal Rhythm</p>
+</div>
+</div>
+</section>
+<!-- Emergency Contacts Section -->
+<section class="mb-12">
+<h2 class="font-h2 text-h2 text-on-background mb-8">Personal Safety Circle</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Contact 1 -->
+<div class="glass-card p-6 rounded-2xl flex items-center gap-4 hover:bg-white/5 transition-all">
+<div class="h-14 w-14 rounded-full border-2 border-primary overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="portrait of a bearded man in outdoor lighting, calm and supportive expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj07jUuyuB7fhpAH_YaP4W9Z9DTTgyRI7jtgjED8wJEBXubTYyPswWZc9195eZRIeKd_dGB8oFfg5QEX2nvGmXej00KNLBM1aKMALJsAsJyIHfAZGMSnZ87vZ6HGKp3HEYeEMDWSS2eUqCnaE5K48r949qNdtKUbNboXywbF7URFXzDdjduD5KfLEDkg2JkvEiGNh5vk3fQvyg3j629SmA2-GSbMHSibfMARTjHVJ8GvdcMo_ZkbxGRfObd27B27u5s03e-uhqCrPv"/>
+</div>
+<div class="flex-1">
+<h4 class="font-lexend font-bold text-white text-sm">Mark Rivers</h4>
+<p class="text-slate-400 text-xs">Primary Contact (Brother)</p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+</div>
+<!-- Contact 2 -->
+<div class="glass-card p-6 rounded-2xl flex items-center gap-4 hover:bg-white/5 transition-all">
+<div class="h-14 w-14 rounded-full border-2 border-primary overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="professional female doctor in a white lab coat with a stethoscope around her neck, clean medical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcVgw1osdIp0Hwka2PMKmEVFKx0QkYbq2lX6Uc5NAknQUViEDVVkvCf9YO6W_JaiuP_w2A0Q28ayvXf-DGoGpJRIKn7MMa9NXyybkTey2zQFBDTnhmJSbahl_SvHwOyyCLnwcPjNb1sXigQVZwjDOP9Mn1VO1yy3bpzedxfr7MMi9kuK6ZGQzzKdCHEq-VAntvkOA2dEmYEJUfpRQFu_3l2z3ATFQXE9b0-hEZM_HywwmYHELPG_OcRwVUR3yAp_8BS0d5IOt0uWmX"/>
+</div>
+<div class="flex-1">
+<h4 class="font-lexend font-bold text-white text-sm">Dr. Sarah Chen</h4>
+<p class="text-slate-400 text-xs">Sports Physician</p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary/10 text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+</div>
+<!-- Add New -->
+<button class="border-2 border-dashed border-white/10 p-6 rounded-2xl flex items-center justify-center gap-3 text-slate-500 hover:border-primary/50 hover:text-primary transition-all group">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-lexend font-bold uppercase text-xs tracking-widest">Add Emergency Contact</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-slate-900/80 backdrop-blur-2xl border-t border-white/10 md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-emerald-400 transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-emerald-400 transition-colors" href="#">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase">Nutrition</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-500 bg-emerald-500/10 rounded-xl px-3 py-1 shadow-[0_0_15px_rgba(34,197,94,0.2)]" href="#">
+<span class="material-symbols-outlined">emergency</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase">Health</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-emerald-400 transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase">Profile</span>
+</a>
+</nav>
+  <script src="navigation.js"></script>
+</body></html>

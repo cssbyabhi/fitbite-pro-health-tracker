@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitBite Pro - Meal Tracker</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="tailwind-config.js"></script>
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden md:flex flex-col fixed left-0 top-0 h-full z-40 w-[280px] bg-slate-900/80 backdrop-blur-2xl border-r border-white/10 shadow-[10px_0_30px_rgba(34,197,94,0.05)]">
+<div class="px-6 py-8">
+<h1 class="text-2xl font-black text-emerald-500 tracking-tighter font-lexend">FitBite Pro</h1>
+<p class="text-slate-400 text-xs mt-1 uppercase tracking-widest font-label-caps">Elite Performance</p>
+</div>
+<nav class="flex-1 mt-4">
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors hover:bg-white/5 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-lexend tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-emerald-500 border-l-4 border-emerald-500 bg-emerald-500/10 font-bold transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-lexend tracking-tight">Meal Tracker</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors hover:bg-white/5 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-lexend tracking-tight">Workout Log</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors hover:bg-white/5 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-lexend tracking-tight">Analytics</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors hover:bg-white/5 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-lexend tracking-tight">Settings</span>
+</a>
+</nav>
+<div class="p-6 border-t border-white/10 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/50 flex items-center justify-center overflow-hidden">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of an athletic man in gym attire with confident expression, dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaNUUohWPJkfHIpKRUXdfn4X_OXezwQc5lBizd4rhdoaAegIqmyI8mir7nhdUMAF1bpVpq9Sdee0bYnyYASmX1O77h3cPkjOsG58VGy3QEKKWY741Uytx-y1KApJpDcgUtbILQcnQpAufnkPQGh0o50ietJKn_d9eZUf3s0xN5wW39Cl6uE1sDdE_otFFAGsNxI-BoLjZ7GGPbhfuBF8zAWFwRSqH1UgkMyg0oRGVJdAchDrfOPd1WnGEfhGNM9144bwv5CSzQzccg"/>
+</div>
+<div>
+<p class="text-sm font-bold font-lexend text-white">Alex Rivers</p>
+<p class="text-[10px] text-slate-500 font-label-caps uppercase">v1.0.4</p>
+</div>
+</div>
+</aside>
+<!-- Top App Bar (Mobile Only) -->
+<header class="md:hidden flex justify-between items-center px-6 py-4 w-full z-30 sticky top-0 bg-slate-900/60 backdrop-blur-lg border-b border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-emerald-500/30">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of an athletic man in gym attire with confident expression, dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGovgV5RChj9ZExWiVMoekwRJXYP08RVRhQY7xmBWtTDtVU1ZdyCzSceem40K5toG9XnXn7XP3XVvwqoL1QkN4zhCn0DR-W3usIhWCDal1VBjAAc8U4nGb_FZ67ic9fJ_N0S1j7RnX6oIoq74LvuXKHrgl68rY-2_vpyj9n5hjxGa3gbFYdUVofQH3whuVVYZd3MATNJ3BoTrPZdGxRvu4bKKJHCb6HE9tX_KwllOJSo_vV5E9mbJ7Ty8HnPr3GcxzetRX1Jcr4DdS"/>
+</div>
+<span class="text-xl font-black text-emerald-400 font-lexend">FitBite Pro</span>
+</div>
+<button class="text-slate-300 hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="md:ml-[280px] min-h-screen p-6 md:p-10 pb-32">
+<!-- Dashboard Header & Stats -->
+<section class="max-w-6xl mx-auto space-y-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-h2 text-white">Meal Tracker</h2>
+<p class="text-slate-400 font-body-md mt-1">Maintaining 2,800 kcal surplus for muscle growth</p>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-3 rounded-xl font-bold flex items-center gap-2 hover:scale-[1.02] active:scale-95 transition-all shadow-[0_0_20px_rgba(34,197,94,0.3)]">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span>Add Meal</span>
+</button>
+</div>
+<!-- Calories & Macros Overview Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Main Calorie Chart Card -->
+<div class="md:col-span-2 glass-card rounded-3xl p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="text-label-caps text-slate-400">Daily Goal Progress</span>
+<span class="text-emerald-400 font-bold text-sm">74% Complete</span>
+</div>
+<div class="py-8 text-center">
+<div class="relative inline-flex items-center justify-center">
+<svg class="w-48 h-48 transform -rotate-90">
+<circle class="text-slate-800" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="143.7" stroke-width="12"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-h1 text-white">2,072</span>
+<span class="text-label-caps text-slate-500 uppercase">kcal remaining</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between border-t border-white/5 pt-4">
+<div class="text-center">
+<p class="text-xs text-slate-500 uppercase font-label-caps">Target</p>
+<p class="text-lg font-bold text-white">2,800</p>
+</div>
+<div class="text-center border-x border-white/5 px-4">
+<p class="text-xs text-slate-500 uppercase font-label-caps">Eaten</p>
+<p class="text-lg font-bold text-primary">728</p>
+</div>
+<div class="text-center">
+<p class="text-xs text-slate-500 uppercase font-label-caps">Burned</p>
+<p class="text-lg font-bold text-white">412</p>
+</div>
+</div>
+</div>
+<!-- Macros Breakdown -->
+<div class="md:col-span-2 grid grid-cols-1 gap-4">
+<!-- Protein Card -->
+<div class="glass-card rounded-2xl p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined" data-icon="egg_alt" style="font-variation-settings: 'FILL' 1;">egg_alt</span>
+</div>
+<div>
+<p class="font-lexend font-semibold text-white">Proteins</p>
+<p class="text-xs text-slate-400">142g of 180g</p>
+</div>
+</div>
+<div class="w-24 bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-emerald-500 h-full w-[78%]"></div>
+</div>
+</div>
+<!-- Carbs Card -->
+<div class="glass-card rounded-2xl p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400">
+<span class="material-symbols-outlined" data-icon="bakery_dining" style="font-variation-settings: 'FILL' 1;">bakery_dining</span>
+</div>
+<div>
+<p class="font-lexend font-semibold text-white">Carbohydrates</p>
+<p class="text-xs text-slate-400">210g of 320g</p>
+</div>
+</div>
+<div class="w-24 bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-blue-500 h-full w-[65%]"></div>
+</div>
+</div>
+<!-- Fats Card -->
+<div class="glass-card rounded-2xl p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-400">
+<span class="material-symbols-outlined" data-icon="opacity" style="font-variation-settings: 'FILL' 1;">opacity</span>
+</div>
+<div>
+<p class="font-lexend font-semibold text-white">Fats</p>
+<p class="text-xs text-slate-400">45g of 90g</p>
+</div>
+</div>
+<div class="w-24 bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-orange-500 h-full w-[50%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Meal List Section -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-2">
+<h3 class="font-h3 text-white">Today's Meals</h3>
+<div class="flex gap-2">
+<button class="p-2 glass-card rounded-lg text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+<button class="p-2 glass-card rounded-lg text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="more_horiz">more_horiz</span>
+</button>
+</div>
+</div>
+<!-- Meal Items -->
+<div class="grid grid-cols-1 gap-4">
+<!-- Breakfast -->
+<div class="glass-card rounded-3xl p-1 pr-6 flex items-center gap-6 group hover:border-emerald-500/30 transition-all">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0">
+<img alt="Breakfast Bowl" class="w-full h-full object-cover" data-alt="overhead shot of a healthy acai bowl with fresh berries, nuts, and banana slices on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWYAGAOD9APOLABEReEvWu2GsskUn1otoIevR4MXLxmx8jMAgj__Vktgcf90Wm0Vtcg1zIybkCbZlsSOzqdP6MWDfGHRt3wE1GCnbf-M8Ss98DEu7et1LG4r1z9KNdZdNovEV2FL2BDd1Av03r6ayy47QwdSYKeH39hg6bdoZwy_bWi7q2lH0OTFdjNdG43-yhZd1bTOoJkGvVDlrnxF2WxijRN7II2yfiMhyH2STG9mWwvrKctu02rbHhER6WhXvOGtoDpCy3wixF"/>
+</div>
+<div class="flex-1 py-4">
+<div class="flex items-center justify-between">
+<span class="text-label-caps text-emerald-400 uppercase">Breakfast</span>
+<span class="font-lexend font-bold text-white">420 kcal</span>
+</div>
+<h4 class="font-lexend text-lg text-white mt-1">Greek Yogurt &amp; Berry Bowl</h4>
+<p class="text-sm text-slate-400">250g Greek Yogurt, 50g Blueberries, 20g Honey</p>
+</div>
+<button class="text-slate-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<!-- Lunch -->
+<div class="glass-card rounded-3xl p-1 pr-6 flex items-center gap-6 group border-l-4 border-l-emerald-500 transition-all">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0">
+<img alt="Lunch Meal" class="w-full h-full object-cover" data-alt="vibrant salad with grilled chicken breast, avocado, and leafy greens in a premium ceramic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXhm_TnSFONkhqNroHgyeCiDs9joLYYnrOXjyqE8gGXFCUmqxFJ335ShJWOBxmUbUyOqNbzU_zzN32eyMyhDTHqpLRGFOUI1OG70LNoqLiXmnHhPqy2j-WmpWTiR82uNrpEzVnrTCsOCIQB41Z09ETziVwjjxJimw9L0es_MPijtHDA8VsRL5S8ssTorvxtLc6uM0nPuMeUNPcThYcrHz_8uQMME7robF43RJgx6cwWVpkvyAtEuC_NqWdpqxtTDzpoYyRez7FrUjb"/>
+</div>
+<div class="flex-1 py-4">
+<div class="flex items-center justify-between">
+<span class="text-label-caps text-emerald-400 uppercase">Lunch</span>
+<span class="font-lexend font-bold text-white">680 kcal</span>
+</div>
+<h4 class="font-lexend text-lg text-white mt-1">Grilled Chicken &amp; Avocado Salad</h4>
+<p class="text-sm text-slate-400">150g Chicken, 1 Avocado, Mixed Greens, Vinaigrette</p>
+</div>
+<button class="text-slate-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<!-- Dinner -->
+<div class="bg-slate-800/20 border-2 border-dashed border-white/5 rounded-3xl p-8 flex flex-col items-center justify-center gap-3">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-slate-500">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<div class="text-center">
+<p class="text-white font-lexend font-medium">No dinner logged yet</p>
+<p class="text-xs text-slate-500 mt-1 uppercase font-label-caps">Expected: 800 kcal</p>
+</div>
+<button class="mt-2 text-emerald-400 font-bold text-sm hover:underline">Log Dinner</button>
+</div>
+<!-- Snacks -->
+<div class="glass-card rounded-3xl p-1 pr-6 flex items-center gap-6 group transition-all">
+<div class="w-24 h-24 rounded-2xl overflow-hidden shrink-0">
+<img alt="Snack Bowl" class="w-full h-full object-cover" data-alt="small bowl filled with raw almonds and walnuts on a rustic wood surface with moody side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVrLchvh-Y2AK0yoMKdSZ20gdH1jDZ_wMm9bDSmNJgQfnHhEeedeXnw6J-akD8oc5VKuA-Sxas7ar6AiDhARdSQ_H_siYy2bGGStGXO_AHDSGbfakR72lzvPDuC9TKpJXeuuTYEHcyywFn1xWaG7SWnh0QUdULZnJgsUO9ismHc04zN3K8Aiv8LDasbL9jJYvqbouIGF1GBdS8wmaE---bK2YJSUcL_tBacaTszfr5hLPG5hyKiyxT9jc_EyIxBThEkV4Nw3VENgLk"/>
+</div>
+<div class="flex-1 py-4">
+<div class="flex items-center justify-between">
+<span class="text-label-caps text-emerald-400 uppercase">Snacks</span>
+<span class="font-lexend font-bold text-white">215 kcal</span>
+</div>
+<h4 class="font-lexend text-lg text-white mt-1">Mixed Raw Nuts</h4>
+<p class="text-sm text-slate-400">30g Almonds, 10g Walnuts</p>
+</div>
+<button class="text-slate-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-slate-900/70 backdrop-blur-xl border-t border-white/10 shadow-[0_-10px_40px_rgba(0,0,0,0.4)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-400 bg-emerald-500/10 rounded-2xl p-2 shadow-[0_0_20px_rgba(34,197,94,0.2)]" href="#">
+<span class="material-symbols-outlined" data-icon="lunch_dining" style="font-variation-settings: 'FILL' 1;">lunch_dining</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Meals</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Workout</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Coach</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Add Meal Glassmorphic Modal Overlay (Static Representation) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-6 bg-slate-950/40 backdrop-blur-md hidden group-focus-within:flex">
+<div class="glass-card w-full max-w-lg rounded-3xl p-8 shadow-[0_20px_50px_rgba(34,197,94,0.15)]">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-h3 text-white">Add New Meal</h3>
+<button class="text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<form class="space-y-6">
+<div class="space-y-1">
+<label class="text-label-caps text-slate-400 uppercase block">Meal Name</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all" placeholder="e.g. Scrambled Eggs with Toast" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-1">
+<label class="text-label-caps text-slate-400 uppercase block">Category</label>
+<select class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-all">
+<option>Breakfast</option>
+<option>Lunch</option>
+<option>Dinner</option>
+<option>Snack</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="text-label-caps text-slate-400 uppercase block">Calories</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-all" placeholder="kcal" type="number"/>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<div class="space-y-1">
+<label class="text-[10px] text-slate-500 uppercase font-label-caps block">Protein (g)</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-white text-sm focus:outline-none focus:border-emerald-500" type="number"/>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] text-slate-500 uppercase font-label-caps block">Carbs (g)</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-white text-sm focus:outline-none focus:border-emerald-500" type="number"/>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] text-slate-500 uppercase font-label-caps block">Fats (g)</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-white text-sm focus:outline-none focus:border-emerald-500" type="number"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-xl shadow-[0_10px_20px_rgba(34,197,94,0.3)] hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                    Save Meal
+                </button>
+</form>
+</div>
+</div>
+  <script src="navigation.js"></script>
+</body></html>

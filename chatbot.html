@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitBite Pro | AI Health Chatbot</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="tailwind-config.js"></script>
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen flex">
+<!-- NavigationDrawer (Shared Component) -->
+<aside class="hidden md:flex flex-col fixed left-0 top-0 h-full z-40 w-[280px] bg-slate-900/80 backdrop-blur-2xl border-r border-white/10 shadow-[10px_0_30px_rgba(34,197,94,0.05)]">
+<div class="p-6">
+<div class="text-2xl font-black text-emerald-500 tracking-tighter font-lexend">FitBite Pro</div>
+<div class="mt-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-emerald-500/30">
+<img class="w-full h-full object-cover" data-alt="Close up professional headshot of a fitness coach with confident expression in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMN5T27vEonaq3fN0TCevSTjhu0s4VVY8VbCUUrQCxG0zYcfMG0_9vRskJRuMTiedcdHLdYp1xwZ8GK7idvjdEOcoTSMhLW0pD1NBUXH0fvzShUWGsD9D9zW8mbHrxsQiDX68p3h1EwWmQRK7gaxEXSYMGRXb0BHYLsVkqnoVrDt7eYH7pyEGfRBqZwjEnhcr_pI4BfL2IGwb0xjmFqNL8Q6qdcekarDnynvR4lwwmulIWdhK9Oaw4afzuZbuNknrg6K3574K8lDBl"/>
+</div>
+<div>
+<p class="font-lexend font-bold text-slate-100 text-sm">Elite Performance</p>
+<p class="text-[10px] text-emerald-500 font-bold tracking-widest uppercase">v1.0.4</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 mt-4">
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-lexend tracking-tight">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-lexend tracking-tight">Meal Tracker</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-lexend tracking-tight">Workout Log</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-lexend tracking-tight">Analytics</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-lexend tracking-tight">Settings</span>
+</a>
+</nav>
+<!-- Active state for Coach/AI (Synthesized) -->
+<div class="mt-auto pb-8">
+<div class="flex items-center gap-4 px-6 py-4 text-emerald-500 border-l-4 border-emerald-500 bg-emerald-500/10 font-bold transition-all">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-lexend tracking-tight">FitBite AI</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-[280px] flex flex-col h-screen relative overflow-hidden">
+<!-- TopAppBar (Shared Component) -->
+<header class="flex justify-between items-center px-6 py-4 w-full z-30 bg-slate-900/60 backdrop-blur-lg border-b border-white/5 sticky top-0">
+<div class="flex items-center gap-3">
+<div class="md:hidden w-8 h-8 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar small icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC749bpQNO4NCNbV67U2OSVXKb31szDDciIFngEbLKDKnt_d6aBEQxsU-SApnVY4L177yjWzb0r1_lOc50zp1ccywSZJju0ncanYJnGuXvrOEizEabmCY7to8kNt07Qt4sfVzufmMx_vj07J-sYEBQW75QkfWJlheuB_ffhe2SHfaFr1QGAmA7GW94hgMB1r3vp-niOsPfoGNmKP0NB6wyiZaHCZTSy9Ym8JzNm3lTJwp3LfWNRp5f7QayGALOqxWwobMyun_i7Zb0-"/>
+</div>
+<h1 class="text-xl font-black text-emerald-400 font-lexend">FitBite Pro</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-300 hover:opacity-80 transition-opacity cursor-pointer active:scale-90" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-slate-300 hover:opacity-80 transition-opacity cursor-pointer active:scale-90" data-icon="more_vert">more_vert</span>
+</div>
+</header>
+<!-- Chat Area -->
+<section class="flex-1 overflow-y-auto p-6 space-y-8 pb-40">
+<!-- AI Message -->
+<div class="flex gap-4 max-w-2xl">
+<div class="w-10 h-10 rounded-2xl bg-emerald-500/20 flex items-center justify-center border border-emerald-500/30 flex-shrink-0">
+<span class="material-symbols-outlined text-emerald-400" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="space-y-2">
+<div class="glass-card p-5 rounded-2xl rounded-tl-none message-glow-primary">
+<p class="font-body-md text-on-surface leading-relaxed">
+                            Hello! I'm <span class="text-emerald-400 font-bold">FitBite AI</span>, your personal performance nutrition coach. How can I help you reach your peak today?
+                        </p>
+</div>
+<p class="text-slate-500 text-[10px] font-lexend font-bold uppercase tracking-widest pl-2">9:41 AM • FitBite AI</p>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex gap-4 max-w-2xl ml-auto flex-row-reverse">
+<div class="w-10 h-10 rounded-2xl bg-slate-800 flex items-center justify-center border border-white/10 flex-shrink-0">
+<span class="material-symbols-outlined text-slate-400" data-icon="person">person</span>
+</div>
+<div class="space-y-2 text-right">
+<div class="bg-emerald-600 p-5 rounded-2xl rounded-tr-none shadow-lg">
+<p class="font-body-md text-white leading-relaxed">
+                            I just finished a 5km run. What's a good high-protein post-workout snack?
+                        </p>
+</div>
+<p class="text-slate-500 text-[10px] font-lexend font-bold uppercase tracking-widest pr-2">9:42 AM • You</p>
+</div>
+</div>
+<!-- AI Detailed Response (Glassmorphic Card) -->
+<div class="flex gap-4 max-w-3xl">
+<div class="w-10 h-10 rounded-2xl bg-emerald-500/20 flex items-center justify-center border border-emerald-500/30 flex-shrink-0">
+<span class="material-symbols-outlined text-emerald-400" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="space-y-4">
+<div class="glass-card p-6 rounded-3xl rounded-tl-none border-emerald-500/10">
+<p class="font-body-md text-on-surface mb-4">Great work on that 5km! For optimal recovery, you need a mix of fast-absorbing protein and complex carbohydrates. Here are my top 3 recommendations:</p>
+<!-- Recommendation Bento -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="bg-white/5 p-4 rounded-2xl border border-white/5 hover:border-emerald-500/30 transition-colors">
+<span class="material-symbols-outlined text-emerald-400 text-3xl mb-2" data-icon="egg">egg</span>
+<p class="font-lexend font-bold text-sm">Hard Boiled Eggs</p>
+<p class="text-xs text-slate-400 mt-1">12g Protein</p>
+</div>
+<div class="bg-white/5 p-4 rounded-2xl border border-white/5 hover:border-emerald-500/30 transition-colors">
+<span class="material-symbols-outlined text-emerald-400 text-3xl mb-2" data-icon="glass_cup">glass_cup</span>
+<p class="font-lexend font-bold text-sm">Greek Yogurt</p>
+<p class="text-xs text-slate-400 mt-1">18g Protein</p>
+</div>
+<div class="bg-white/5 p-4 rounded-2xl border border-white/5 hover:border-emerald-500/30 transition-colors">
+<span class="material-symbols-outlined text-emerald-400 text-3xl mb-2" data-icon="energy_savings_leaf">energy_savings_leaf</span>
+<p class="font-lexend font-bold text-sm">Protein Smoothie</p>
+<p class="text-xs text-slate-400 mt-1">25g Protein</p>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-white/5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-400 text-sm" data-icon="bolt">bolt</span>
+<span class="text-xs font-label-caps text-emerald-400 uppercase">AI Recommendation</span>
+</div>
+<p class="text-sm text-slate-300 mt-2 italic">Pro-tip: Consume within 45 minutes of finishing your run for the metabolic window.</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-lexend text-slate-300 hover:bg-white/10 transition-all flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="thumb_up">thumb_up</span> Helpful
+                        </button>
+<button class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-lexend text-slate-300 hover:bg-white/10 transition-all">
+                            Tell me more
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Interaction Layer -->
+<footer class="absolute bottom-0 left-0 w-full p-4 md:p-8 bg-gradient-to-t from-background via-background/95 to-transparent">
+<!-- Suggested Prompts -->
+<div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar max-w-4xl mx-auto">
+<button class="whitespace-nowrap px-4 py-2 rounded-xl glass-card text-sm font-lexend text-slate-200 hover:border-emerald-500/50 hover:scale-[1.02] transition-all cursor-pointer">
+                    What should I eat for dinner?
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-xl glass-card text-sm font-lexend text-slate-200 hover:border-emerald-500/50 hover:scale-[1.02] transition-all cursor-pointer">
+                    How many calories in an apple?
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-xl glass-card text-sm font-lexend text-slate-200 hover:border-emerald-500/50 hover:scale-[1.02] transition-all cursor-pointer">
+                    Plan my macro split
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-xl glass-card text-sm font-lexend text-slate-200 hover:border-emerald-500/50 hover:scale-[1.02] transition-all cursor-pointer">
+                    Recovery tips
+                </button>
+</div>
+<!-- Chat Input Area -->
+<div class="max-w-4xl mx-auto glass-card rounded-[32px] p-2 flex items-center gap-2 border-emerald-500/20 group focus-within:border-emerald-500/40 focus-within:shadow-[0_0_40px_rgba(34,197,94,0.1)] transition-all">
+<button class="w-12 h-12 flex items-center justify-center text-slate-400 hover:text-emerald-400 transition-colors">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-slate-100 placeholder-slate-500 font-body-md py-3 px-2" placeholder="Ask FitBite AI anything..." type="text"/>
+<button class="w-12 h-12 flex items-center justify-center text-slate-400 hover:text-emerald-400 transition-colors">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-emerald-500 text-on-primary flex items-center justify-center shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="send" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+<!-- BottomNavBar (Shared Component - Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-slate-900/70 backdrop-blur-xl border-t border-white/10 shadow-[0_-10px_40px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="lunch_dining">lunch_dining</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Meals</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Workout</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-400 bg-emerald-500/10 rounded-2xl p-2 shadow-[0_0_20px_rgba(34,197,94,0.2)]" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Coach</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</main>
+<!-- Visual Polish: Background Gradients -->
+<div class="fixed top-[-10%] right-[-5%] w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[120px] pointer-events-none z-0"></div>
+<div class="fixed bottom-[-10%] left-[-5%] w-[400px] h-[400px] bg-blue-500/5 rounded-full blur-[100px] pointer-events-none z-0"></div>
+  <script src="navigation.js"></script>
+</body></html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="tailwind-config.js"></script>
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- Navigation Drawer (Desktop) -->
+<aside class="hidden md:flex flex-col fixed left-0 top-0 h-full z-40 w-[280px] bg-slate-900/80 backdrop-blur-2xl border-r border-white/10 shadow-[10px_0_30px_rgba(34,197,94,0.05)]">
+<div class="p-6 flex flex-col items-start">
+<span class="text-2xl font-black text-emerald-500 tracking-tighter font-lexend">FitBite Pro</span>
+<span class="text-xs text-slate-400 font-lexend tracking-tight mt-1">Elite Performance • v1.0.4</span>
+</div>
+<nav class="flex-1 mt-4">
+<div class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors cursor-pointer hover:bg-white/5 hover:scale-[1.02]">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-lexend tracking-tight">Dashboard</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors cursor-pointer hover:bg-white/5 hover:scale-[1.02]">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-lexend tracking-tight">Meal Tracker</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors cursor-pointer hover:bg-white/5 hover:scale-[1.02]">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-lexend tracking-tight">Workout Log</span>
+</div>
+<!-- ACTIVE: Analytics (Closest to Calculator/Data) -->
+<div class="flex items-center gap-4 px-6 py-4 text-emerald-500 border-l-4 border-emerald-500 bg-emerald-500/10 font-bold transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-lexend tracking-tight">Analytics</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:text-slate-100 transition-colors cursor-pointer hover:bg-white/5 hover:scale-[1.02]">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-lexend tracking-tight">Settings</span>
+</div>
+</nav>
+<div class="p-6 border-t border-white/10 flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a fit professional athlete with neutral expression in high-contrast athletic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3VgeYtdrST4q6O6a-BicULyq1yChvwyd2pusX0pvMbiyRqYgeBr_Hyb3YS46r-6168D7nFTO0t92r02JwdSq_e4WS2UcN6n-0-cQcHgQpeMxaUNzzFxulAJcmsKXYnY6g00FLmOj-NL-hb3Z2ca44hio5AsUCbB8CvWOx5LSmZow4GF1mm7CYLeqLdZJrkBqkrwK6bS3L4Db6V0szVmHm0Go5CUtYOcidDOhmtqa7884yun00_PaoBlejUVJwmd0pb-ZXcBIms48-"/>
+</div>
+<div>
+<p class="text-sm font-bold font-lexend">User Profile Avatar</p>
+<p class="text-[10px] text-slate-400 uppercase tracking-widest">Premium Member</p>
+</div>
+</div>
+</aside>
+<!-- Top App Bar (Mobile Only) -->
+<header class="md:hidden flex justify-between items-center px-6 py-4 w-full z-30 sticky top-0 bg-slate-900/60 backdrop-blur-lg border-b border-white/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="fit male athlete profile picture with focused expression on a dark studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQmC55ufI4jUMAwdVbDGbryzwLeszC2cYdMQ7GuHEZW-WIMBFfjg2D7dCaV8m2ZB8xO1ZGOg2A96J-CaTBo7qV9nizUAdzU7vbQqLVXCdzeLMUiGg3qm-o1jkyBTIKXfcAIGrvTeeDz1UnRo1LS_-bKEalL3Hxud5OzkaMWmODUDsC8KS9yjySyH6zJrlka24PjPlvXl-OPjN5wjNLIvcUCP4rIUR93uaa2Mr9y6zdQmwtC3x5UCZOHSFJ_uA1PrNc54NbYvhfI8kg"/>
+</div>
+<h1 class="text-xl font-black text-emerald-400 font-lexend">FitBite Pro</h1>
+</div>
+<span class="material-symbols-outlined text-emerald-500" data-icon="notifications">notifications</span>
+</header>
+<!-- Main Content Canvas -->
+<main class="md:ml-[280px] p-6 md:p-10 pb-32 min-h-screen">
+<div class="max-w-5xl mx-auto space-y-8">
+<!-- Header Section -->
+<section class="space-y-2">
+<h2 class="font-h2 text-h2 text-on-surface">BMI Calculator</h2>
+<p class="text-outline font-body-md max-w-2xl">Analyze your body composition with precision. Our clinical-grade calculator provides insights into your metabolic health profile.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Input Section -->
+<div class="lg:col-span-5 glass-card rounded-3xl p-8 space-y-8 flex flex-col justify-center">
+<div class="space-y-6">
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-outline uppercase">Height (cm)</label>
+<span class="font-h3 text-h3 text-emerald-400">175 <span class="text-sm font-normal text-outline">cm</span></span>
+</div>
+<input class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer" max="250" min="100" type="range" value="175"/>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-outline uppercase">Weight (kg)</label>
+<span class="font-h3 text-h3 text-emerald-400">72 <span class="text-sm font-normal text-outline">kg</span></span>
+</div>
+<input class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer" max="200" min="30" type="range" value="72"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-primary text-on-primary py-4 rounded-xl font-lexend font-bold hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(75,226,119,0.3)]">
+<span class="material-symbols-outlined" data-icon="calculate">calculate</span>
+                            Analyze
+                        </button>
+<button class="bg-surface-variant/50 border border-white/10 text-on-surface py-4 rounded-xl font-lexend font-semibold hover:bg-white/10 active:scale-95 transition-all">
+                            Reset
+                        </button>
+</div>
+</div>
+<!-- Result Gauge Section -->
+<div class="lg:col-span-7 glass-card rounded-3xl p-8 flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Decoration -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-emerald-500/10 blur-[100px] rounded-full"></div>
+<div class="relative w-64 h-64 md:w-80 md:h-80">
+<!-- Gauge SVG Simulation -->
+<svg class="w-full h-full -rotate-180" viewbox="0 0 100 100">
+<!-- Background Track -->
+<path d="M 10 50 A 40 40 0 1 1 90 50" fill="none" stroke="rgba(255,255,255,0.05)" stroke-linecap="round" stroke-width="8"></path>
+<!-- Colored Segments -->
+<path d="M 10 50 A 40 40 0 0 1 30 18" fill="none" stroke="#3b82f6" stroke-linecap="round" stroke-width="8"></path> <!-- Underweight -->
+<path d="M 32 17 A 40 40 0 0 1 68 17" fill="none" stroke="#4be277" stroke-linecap="round" stroke-width="8"></path> <!-- Normal -->
+<path d="M 70 18 A 40 40 0 0 1 90 50" fill="none" stroke="#f59e0b" stroke-linecap="round" stroke-width="8"></path> <!-- Overweight -->
+</svg>
+<!-- Central Value -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center mt-12">
+<span class="text-outline font-label-caps tracking-widest uppercase">Your BMI</span>
+<span class="font-h1 text-[64px] text-on-surface leading-none mt-2">23.5</span>
+<div class="mt-4 px-4 py-1.5 bg-emerald-500/10 border border-emerald-500/20 rounded-full">
+<span class="text-emerald-400 font-lexend font-bold text-sm tracking-wide">NORMAL WEIGHT</span>
+</div>
+</div>
+</div>
+<!-- Metrics Breakdown -->
+<div class="w-full grid grid-cols-4 gap-2 mt-8">
+<div class="text-center p-2 rounded-xl bg-white/5 border border-white/5">
+<p class="text-[10px] text-outline font-label-caps mb-1">UNDER</p>
+<p class="text-xs font-bold text-blue-400">&lt; 18.5</p>
+</div>
+<div class="text-center p-2 rounded-xl bg-emerald-500/10 border border-emerald-500/20">
+<p class="text-[10px] text-emerald-400 font-label-caps mb-1">IDEAL</p>
+<p class="text-xs font-bold text-emerald-400">18.5-25</p>
+</div>
+<div class="text-center p-2 rounded-xl bg-white/5 border border-white/5">
+<p class="text-[10px] text-outline font-label-caps mb-1">OVER</p>
+<p class="text-xs font-bold text-amber-400">25-30</p>
+</div>
+<div class="text-center p-2 rounded-xl bg-white/5 border border-white/5">
+<p class="text-[10px] text-outline font-label-caps mb-1">OBESE</p>
+<p class="text-xs font-bold text-red-400">&gt; 30</p>
+</div>
+</div>
+</div>
+<!-- Health Tips (Bottom Row Bento) -->
+<div class="lg:col-span-8 glass-card rounded-3xl p-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-2xl bg-emerald-500/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-400" data-icon="verified">verified</span>
+</div>
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">Personalized Insights</h3>
+<p class="text-sm text-outline">Clinical recommendations for a BMI of 23.5</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-emerald-500/30 transition-colors">
+<span class="material-symbols-outlined text-emerald-400" data-icon="restaurant">restaurant</span>
+<div>
+<p class="font-bold text-on-surface">Caloric Maintenance</p>
+<p class="text-sm text-outline mt-1">Based on your metrics, aim for 2,450 kcal to sustain your current metabolic rate.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-emerald-500/30 transition-colors">
+<span class="material-symbols-outlined text-emerald-400" data-icon="fitness_center">fitness_center</span>
+<div>
+<p class="font-bold text-on-surface">Strength Focus</p>
+<p class="text-sm text-outline mt-1">Your BMI is in the ideal range. Focus on hypertrophy to improve body composition.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Motivation Card -->
+<div class="lg:col-span-4 rounded-3xl relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="dramatic wide angle of a dark modern home gym with soft ambient green lighting and premium equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmf0yd2NUKVXN-kN3Zj3cs2RpjPyCDFKI0Hw2KFQxqynB4JAy5ZwJoNMjfUYiHCYk-d8-xZrwL7jkLpZGRYeS0nWHhRU4KRNtsXfwYwsKzVT1p8GlICmbZzcb33VfQ7BY2V9nN-pw0_taie3kupJiUDXseuDU-nbwBWKnVhWA3JDQe3lQ1651dy2wjf81_q2qfrpdE69CcZC82nhQOz24eW0pUzlQ6DO54c8aXWeSrWqBu7hbfjNnDLOLDKvh3Z0LKwmwPaaeFYog1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+<div class="relative h-full flex flex-col justify-end p-8">
+<span class="font-label-caps text-emerald-400 mb-2 uppercase">Pro Tip</span>
+<h4 class="font-h3 text-white">Body composition matters more than just weight.</h4>
+<p class="text-sm text-slate-300 mt-2">Track your muscle mass and body fat percentage for a more complete picture of your elite performance.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-slate-900/70 backdrop-blur-xl border-t border-white/10 shadow-[0_-10px_40px_rgba(0,0,0,0.4)]">
+<div class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-emerald-300 transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-emerald-300 transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="lunch_dining">lunch_dining</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Meals</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-emerald-300 transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Workout</span>
+</div>
+<div class="flex flex-col items-center justify-center text-emerald-400 bg-emerald-500/10 rounded-2xl p-2 shadow-[0_0_20px_rgba(34,197,94,0.2)]">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Coach</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 p-2 hover:text-emerald-300 transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold font-lexend uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+  <script src="navigation.js"></script>
+</body></html>
